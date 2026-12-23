@@ -5,7 +5,7 @@ $${\color{#b29d94}there'sㅤnoㅤsuchㅤthingㅤasㅤperfection!}$$
 </div>
 
 <div align="center">
-  <a href="https://iamraj.vercel.app/">
+  <a href="https://rajhere.vercel.app/">
     <img src="https://img.icons8.com/fluency/48/laptop-coding.png" alt="Portfolio" height="40" width="40"/>
   </a>
   &nbsp;&nbsp;&nbsp;
